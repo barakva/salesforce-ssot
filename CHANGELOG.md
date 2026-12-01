@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The repo moved to `barakva/salesforce-ssot`. Old links and clones redirect. To update an existing install, run `git remote set-url origin https://github.com/barakva/salesforce-ssot.git`, or remove the plugin marketplace and add `barakva/salesforce-ssot` again.
+
 ## 0.12.0 — 2026-11-23
 
 Ready-to-share release: a final privacy audit and a full ship-readiness review.

@@ -83,13 +83,13 @@ Why a local snapshot instead of live queries through an MCP server? One fuzzy pa
 
 **As a Claude Code plugin**
 ```
-/plugin marketplace add BarakGrips/salesforce-ssot
+/plugin marketplace add barakva/salesforce-ssot
 /plugin install salesforce-ssot@salesforce-ssot
 ```
 
 **As a plain skill** (all your projects; use `.claude/skills/` inside a project for one project only):
 ```bash
-git clone https://github.com/BarakGrips/salesforce-ssot.git ~/.claude/skills/salesforce-ssot
+git clone https://github.com/barakva/salesforce-ssot.git ~/.claude/skills/salesforce-ssot
 ```
 The folder name must stay `salesforce-ssot`.
 
